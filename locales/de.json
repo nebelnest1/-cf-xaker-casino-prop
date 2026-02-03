@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELAIS: SUCHEN...",
+  "target_jackpot": "Ziel-Jackpot",
+  "waiting_input": "WARTE AUF EINGABE...",
+  "hold_hint": "DRÜCKEN ZUM HACKEN",
+  "connecting": "VERBINDUNG...",
+  "masking": "IP MASKIEREN",
+  "redirecting": "GELD TRANSFER...",
+  "unlocking": "ENTSPERREN...",
+  "dont_let_go": "NICHT LOSLASSEN!",
+  "access_ready": "ZUGRIFF BEREIT",
+  "release_continue": "LOSLASSEN",
+  "connection_lost": "VERBINDUNG WEG",
+  "try_again": "NOCHMAL (HALTEN)",
+  "access_granted": "ZUGRIFF ERLAUBT",
+  "win_title": "HACK ERFOLGREICH!",
+  "funds_redirected": "Geld gesendet an:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "JETZT ABHEBEN"
+}

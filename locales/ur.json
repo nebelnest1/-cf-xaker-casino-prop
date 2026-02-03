@@ -1,0 +1,20 @@
+{
+  "relay_status": "ریلے: سراغ لگا رہا ہے...",
+  "target_jackpot": "ٹارگٹ جیک پاٹ",
+  "waiting_input": "ان پٹ کا انتظار...",
+  "hold_hint": "ہیک کرنے کے لیے دبائیں",
+  "connecting": "جڑ رہا ہے...",
+  "masking": "IP چھپا رہا ہے",
+  "redirecting": "فنڈز منتقل ہو رہے ہیں...",
+  "unlocking": "انلاک ہو رہا ہے...",
+  "dont_let_go": "مت چھوڑیں!",
+  "access_ready": "رسائی تیار ہے",
+  "release_continue": "جاری رکھنے کے لیے چھوڑ دیں",
+  "connection_lost": "رابطہ ٹوٹ گیا",
+  "try_again": "دوبارہ کوشش کریں",
+  "access_granted": "رسائی دی گئی",
+  "win_title": "کامیاب چوری!",
+  "funds_redirected": "فنڈز بھیجے گئے:",
+  "bonus_text": "بونس:",
+  "withdraw_btn": "ابھی نکلوائیں"
+}

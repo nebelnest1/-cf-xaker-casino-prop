@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELÉ: DETEKCE...",
+  "target_jackpot": "Cílový Jackpot",
+  "waiting_input": "ČEKÁM NA VSTUP...",
+  "hold_hint": "DRŽ PRO HACKNUTÍ",
+  "connecting": "PŘIPOJOVÁNÍ...",
+  "masking": "SKRÝVÁNÍ IP",
+  "redirecting": "PŘEVOD PROSTŘEDKŮ...",
+  "unlocking": "ODEMYKÁNÍ...",
+  "dont_let_go": "NEPOUŠTĚJ!",
+  "access_ready": "PŘÍSTUP PŘIPRAVEN",
+  "release_continue": "PUSTIT PRO POKRAČOVÁNÍ",
+  "connection_lost": "SPOJENÍ ZTRACENO",
+  "try_again": "ZKUS TO ZNOVU",
+  "access_granted": "PŘÍSTUP POVOLEN",
+  "win_title": "LOUPEŽ ÚSPĚŠNÁ!",
+  "funds_redirected": "Peníze odeslány do:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "VYBRAT NYNÍ"
+}

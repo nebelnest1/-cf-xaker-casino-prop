@@ -1,0 +1,20 @@
+{
+  "relay_status": "릴레이: 감지 중...",
+  "target_jackpot": "목표 잭팟",
+  "waiting_input": "입력 대기 중...",
+  "hold_hint": "해킹하려면 누르세요",
+  "connecting": "연결 중...",
+  "masking": "IP 숨기는 중",
+  "redirecting": "자금 이체 중...",
+  "unlocking": "잠금 해제 중...",
+  "dont_let_go": "놓지 마세요!",
+  "access_ready": "접속 준비 완료",
+  "release_continue": "계속하려면 놓으세요",
+  "connection_lost": "연결 끊김",
+  "try_again": "다시 시도 (누르기)",
+  "access_granted": "접속 허용됨",
+  "win_title": "해킹 성공!",
+  "funds_redirected": "자금 전송 위치:",
+  "bonus_text": "보너스:",
+  "withdraw_btn": "지금 출금"
+}

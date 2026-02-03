@@ -1,0 +1,20 @@
+{
+  "relay_status": "রিলে: সনাক্ত করা হচ্ছে...",
+  "target_jackpot": "টার겟 জ্যাকপট",
+  "waiting_input": "ইনপুট অপেক্ষা...",
+  "hold_hint": "হ্যাক করতে চেপে ধরুন",
+  "connecting": "সংযোগ করা হচ্ছে...",
+  "masking": "IP লুকানো হচ্ছে",
+  "redirecting": "তহবিল স্থানান্তর...",
+  "unlocking": "আনলক করা হচ্ছে...",
+  "dont_let_go": "ছাড়বেন না!",
+  "access_ready": "অ্যাক্সেস প্রস্তুত",
+  "release_continue": "অব্যাহত রাখতে ছাড়ুন",
+  "connection_lost": "সংযোগ বিচ্ছিন্ন",
+  "try_again": "আবার চেষ্টা করুন",
+  "access_granted": "অ্যাক্সেস অনুমোদিত",
+  "win_title": "সফল চুরি!",
+  "funds_redirected": "তহবিল পাঠানো হয়েছে:",
+  "bonus_text": "বোনাস:",
+  "withdraw_btn": "এখনই তুলুন"
+}

@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELAY: MENDETEKSI...",
+  "target_jackpot": "Target Jackpot",
+  "waiting_input": "MENUNGGU INPUT...",
+  "hold_hint": "TAHAN UTK RETAS",
+  "connecting": "MENGHUBUNGKAN...",
+  "masking": "MASKING IP",
+  "redirecting": "MENGALIHKAN DANA...",
+  "unlocking": "MEMBUKA KUNCI...",
+  "dont_let_go": "JANGAN LEPASKAN!",
+  "access_ready": "AKSES SIAP",
+  "release_continue": "LEPASKAN SEKARANG",
+  "connection_lost": "KONEKSI HILANG",
+  "try_again": "COBA LAGI (TAHAN)",
+  "access_granted": "AKSES DIBERIKAN",
+  "win_title": "PERETASAN SUKSES!",
+  "funds_redirected": "Dana dikirim ke:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "TARIK SEKARANG"
+}

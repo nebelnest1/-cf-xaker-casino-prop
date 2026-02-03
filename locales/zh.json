@@ -1,0 +1,20 @@
+{
+  "relay_status": "中继: 检测中...",
+  "target_jackpot": "目标大奖",
+  "waiting_input": "等待输入...",
+  "hold_hint": "长按以入侵",
+  "connecting": "连接中...",
+  "masking": "隐藏 IP",
+  "redirecting": "转移资金...",
+  "unlocking": "解锁中...",
+  "dont_let_go": "不要松手！",
+  "access_ready": "访问就绪",
+  "release_continue": "松手以继续",
+  "connection_lost": "连接丢失",
+  "try_again": "重试 (长按)",
+  "access_granted": "访问已授权",
+  "win_title": "入侵成功！",
+  "funds_redirected": "资金发送至:",
+  "bonus_text": "奖励:",
+  "withdraw_btn": "立即提现"
+}

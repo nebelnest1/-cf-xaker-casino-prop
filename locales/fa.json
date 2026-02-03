@@ -1,0 +1,20 @@
+{
+  "relay_status": "رله: در حال شناسایی...",
+  "target_jackpot": "جکپات هدف",
+  "waiting_input": "منتظر ورودی...",
+  "hold_hint": "برای هک نگه دارید",
+  "connecting": "در حال اتصال...",
+  "masking": "پنهان کردن IP",
+  "redirecting": "انتقال وجوه...",
+  "unlocking": "باز کردن قفل...",
+  "dont_let_go": "رها نکنید!",
+  "access_ready": "دسترسی آماده است",
+  "release_continue": "برای ادامه رها کنید",
+  "connection_lost": "اتصال قطع شد",
+  "try_again": "تلاش مجدد (نگه دارید)",
+  "access_granted": "دسترسی مجاز شد",
+  "win_title": "سرقت موفق!",
+  "funds_redirected": "وجوه ارسال شد به:",
+  "bonus_text": "پاداش:",
+  "withdraw_btn": "برداشت وجه"
+}

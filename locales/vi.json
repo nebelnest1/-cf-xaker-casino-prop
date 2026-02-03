@@ -1,0 +1,20 @@
+{
+  "relay_status": "MÁY CHỦ: ĐANG TÌM...",
+  "target_jackpot": "Mục Tiêu Jackpot",
+  "waiting_input": "ĐANG CHỜ...",
+  "hold_hint": "GIỮ ĐỂ HACK",
+  "connecting": "ĐANG KẾT NỐI...",
+  "masking": "ẨN IP",
+  "redirecting": "CHUYỂN TIỀN...",
+  "unlocking": "MỞ KHÓA...",
+  "dont_let_go": "ĐỪNG BUÔNG TAY!",
+  "access_ready": "TRUY CẬP SẴN SÀNG",
+  "release_continue": "THẢ TAY ĐỂ TIẾP TỤC",
+  "connection_lost": "MẤT KẾT NỐI",
+  "try_again": "THỬ LẠI (GIỮ)",
+  "access_granted": "TRUY CẬP THÀNH CÔNG",
+  "win_title": "HACK THÀNH CÔNG!",
+  "funds_redirected": "Tiền gửi đến:",
+  "bonus_text": "Thưởng:",
+  "withdraw_btn": "RÚT TIỀN NGAY"
+}

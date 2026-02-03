@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELAIS: DETECTEREN...",
+  "target_jackpot": "Doel Jackpot",
+  "waiting_input": "WACHTEN OP INVOER...",
+  "hold_hint": "HOUD IN OM TE HACKEN",
+  "connecting": "VERBINDEN...",
+  "masking": "IP MASKEREN",
+  "redirecting": "GELD OVERMAKEN...",
+  "unlocking": "ONTGRENDELEN...",
+  "dont_let_go": "NIET LOSLATEN!",
+  "access_ready": "TOEGANG GEREED",
+  "release_continue": "LAAT LOS OM VERDER TE GAAN",
+  "connection_lost": "VERBINDING VERBROKEN",
+  "try_again": "PROBEER OPNIEUW",
+  "access_granted": "TOEGANG VERLEEND",
+  "win_title": "KRAAK SUCCESVOL!",
+  "funds_redirected": "Geld verzonden naar:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "NU OPNEMEN"
+}

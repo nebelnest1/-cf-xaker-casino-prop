@@ -1,0 +1,20 @@
+{
+  "relay_status": "रिले: खोज रहा है...",
+  "target_jackpot": "लक्ष्य जैकपॉट",
+  "waiting_input": "इनपुट की प्रतीक्षा...",
+  "hold_hint": "हैक करने के लिए दबाएं",
+  "connecting": "कनेक्ट हो रहा है...",
+  "masking": "IP छिपा रहा है",
+  "redirecting": "फंड ट्रांसफर...",
+  "unlocking": "अनलॉक हो रहा है...",
+  "dont_let_go": "छोड़ना मत!",
+  "access_ready": "एक्सेस तैयार",
+  "release_continue": "जारी रखने के लिए छोड़ें",
+  "connection_lost": "कनेक्शन टूट गया",
+  "try_again": "पुनः प्रयास करें",
+  "access_granted": "एक्सेस मिल गया",
+  "win_title": "सफल चोरी!",
+  "funds_redirected": "फंड भेजा गया:",
+  "bonus_text": "बोनस:",
+  "withdraw_btn": "अभी निकालें"
+}

@@ -1,0 +1,20 @@
+{
+  "relay_status": "リレー: 検出中...",
+  "target_jackpot": "ターゲット・ジャックポット",
+  "waiting_input": "入力待ち...",
+  "hold_hint": "ハックするには長押し",
+  "connecting": "接続中...",
+  "masking": "IP 隠蔽中",
+  "redirecting": "送金中...",
+  "unlocking": "ロック解除中...",
+  "dont_let_go": "離さないで！",
+  "access_ready": "アクセス準備完了",
+  "release_continue": "指を離して続行",
+  "connection_lost": "接続が切れました",
+  "try_again": "再試行（長押し）",
+  "access_granted": "アクセス許可",
+  "win_title": "強盗成功！",
+  "funds_redirected": "送金先:",
+  "bonus_text": "ボーナス:",
+  "withdraw_btn": "今すぐ引き出す"
+}

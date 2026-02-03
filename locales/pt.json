@@ -1,0 +1,20 @@
+{
+  "relay_status": "NÓ: DETECTANDO...",
+  "target_jackpot": "Jackpot Alvo",
+  "waiting_input": "AGUARDANDO ENTRADA...",
+  "hold_hint": "SEGURE P/ HACKEAR",
+  "connecting": "CONECTANDO...",
+  "masking": "OCULTANDO IP",
+  "redirecting": "REDIRECIONANDO...",
+  "unlocking": "DESBLOQUEANDO...",
+  "dont_let_go": "NÃO SOLTE!",
+  "access_ready": "ACESSO PRONTO",
+  "release_continue": "SOLTE PARA CONTINUAR",
+  "connection_lost": "CONEXÃO PERDIDA",
+  "try_again": "TENTE DE NOVO",
+  "access_granted": "ACESSO CONCEDIDO",
+  "win_title": "ROUBO SUCESSO!",
+  "funds_redirected": "Fundos para:",
+  "bonus_text": "Bônus:",
+  "withdraw_btn": "SACAR AGORA"
+}

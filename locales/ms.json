@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELAY: MENGESAN...",
+  "target_jackpot": "Jackpot Sasaran",
+  "waiting_input": "MENUNGGU INPUT...",
+  "hold_hint": "TAHAN UTK HACK",
+  "connecting": "MENYAMBUNG...",
+  "masking": "MENYEMBUNYIKAN IP",
+  "redirecting": "MEMINDAHKAN DANA...",
+  "unlocking": "MEMBUKA KUNCI...",
+  "dont_let_go": "JANGAN LEPASKAN!",
+  "access_ready": "AKSES SEDIA",
+  "release_continue": "LEPASKAN SEKARANG",
+  "connection_lost": "SAMBUNGAN TERPUTUS",
+  "try_again": "CUBA LAGI (TAHAN)",
+  "access_granted": "AKSES DIBENARKAN",
+  "win_title": "ROMPAKAN BERJAYA!",
+  "funds_redirected": "Dana dihantar ke:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "KELUARKAN SEKARANG"
+}

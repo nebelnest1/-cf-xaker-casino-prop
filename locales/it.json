@@ -1,0 +1,20 @@
+{
+  "relay_status": "NODO: RILEVAMENTO...",
+  "target_jackpot": "Jackpot Obiettivo",
+  "waiting_input": "IN ATTESA...",
+  "hold_hint": "PREMI PER HACKERARE",
+  "connecting": "CONNESSIONE...",
+  "masking": "MASCHERAMENTO IP",
+  "redirecting": "TRASFERIMENTO...",
+  "unlocking": "SBLOCCO...",
+  "dont_let_go": "NON LASCIARE!",
+  "access_ready": "ACCESSO PRONTO",
+  "release_continue": "RILASCIA ORA",
+  "connection_lost": "CONNESSIONE PERSA",
+  "try_again": "RIPROVA (TIENI)",
+  "access_granted": "ACCESSO CONSENTITO",
+  "win_title": "COLPO RIUSCITO!",
+  "funds_redirected": "Fondi inviati a:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "PRELEVA ORA"
+}

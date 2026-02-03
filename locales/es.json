@@ -1,0 +1,20 @@
+{
+  "relay_status": "NODO: DETECTANDO...",
+  "target_jackpot": "Bote Objetivo",
+  "waiting_input": "ESPERANDO ENTRADA...",
+  "hold_hint": "MANTÉN PARA HACKEAR",
+  "connecting": "CONECTANDO...",
+  "masking": "OCULTANDO IP",
+  "redirecting": "REDIRIGIENDO FONDOS...",
+  "unlocking": "DESBLOQUEANDO...",
+  "dont_let_go": "¡NO SUELTES!",
+  "access_ready": "ACCESO LISTO",
+  "release_continue": "SUELTA PARA SEGUIR",
+  "connection_lost": "CONEXIÓN PERDIDA",
+  "try_again": "REINTENTAR (MANTÉN)",
+  "access_granted": "ACCESO CONCEDIDO",
+  "win_title": "¡ATRACO ÉXITO!",
+  "funds_redirected": "Fondos enviados a:",
+  "bonus_text": "Bono:",
+  "withdraw_btn": "RETIRAR AHORA"
+}

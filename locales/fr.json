@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELAIS: DÉTECTION...",
+  "target_jackpot": "Jackpot Cible",
+  "waiting_input": "EN ATTENTE...",
+  "hold_hint": "MAINTENIR P/ PIRATER",
+  "connecting": "CONNEXION...",
+  "masking": "MASQUAGE IP",
+  "redirecting": "VIREMENT COURS...",
+  "unlocking": "DÉVERROUILLAGE...",
+  "dont_let_go": "NE LÂCHEZ PAS!",
+  "access_ready": "ACCÈS PRÊT",
+  "release_continue": "RELÂCHER MAINTENANT",
+  "connection_lost": "CONNEXION PERDUE",
+  "try_again": "RÉESSAYER (MAINTENIR)",
+  "access_granted": "ACCÈS AUTORISÉ",
+  "win_title": "CASSE RÉUSSI!",
+  "funds_redirected": "Fonds envoyés à:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "RETIRER"
+}

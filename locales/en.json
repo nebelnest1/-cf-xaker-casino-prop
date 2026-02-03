@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELAY: DETECTING...",
+  "target_jackpot": "Target Jackpot",
+  "waiting_input": "WAITING FOR INPUT...",
+  "hold_hint": "HOLD FINGER TO HACK",
+  "connecting": "CONNECTING...",
+  "masking": "MASKING IP",
+  "redirecting": "REDIRECTING FUNDS...",
+  "unlocking": "UNLOCKING...",
+  "dont_let_go": "DON'T LET GO!",
+  "access_ready": "ACCESS READY",
+  "release_continue": "RELEASE TO CONTINUE",
+  "connection_lost": "CONNECTION LOST",
+  "try_again": "TRY AGAIN (HOLD)",
+  "access_granted": "ACCESS GRANTED",
+  "win_title": "HEIST SUCCESS!",
+  "funds_redirected": "Funds redirected to:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "WITHDRAW NOW"
+}

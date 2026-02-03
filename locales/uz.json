@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELAY: QIDIRILMOQDA...",
+  "target_jackpot": "Maqsadli Jekpot",
+  "waiting_input": "KIRITISH KUTILMOQDA...",
+  "hold_hint": "BUZISH UCHUN BOSIB TURING",
+  "connecting": "ULANMOQDA...",
+  "masking": "IP YASHIRILMOQDA",
+  "redirecting": "MABLAG' O'TKAZILMOQDA...",
+  "unlocking": "OCHILMOQDA...",
+  "dont_let_go": "QO'YIB YUBORMANG!",
+  "access_ready": "KIRISH TAYYOR",
+  "release_continue": "DAVOM ETISH UCHUN QO'YIB YUBORING",
+  "connection_lost": "ALOQA UZILDI",
+  "try_again": "QAYTA URINIB KO'RING",
+  "access_granted": "KIRISH RUXSAT ETILDI",
+  "win_title": "O'G'IRLIK MUVAFFAQIYATLI!",
+  "funds_redirected": "Mablag' yuborildi:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "HOZIR YECHIB OLISH"
+}

@@ -1,0 +1,20 @@
+{
+  "relay_status": "RÖLE: ARANIYOR...",
+  "target_jackpot": "Hedef Jackpot",
+  "waiting_input": "GİRİŞ BEKLENİYOR...",
+  "hold_hint": "HACK İÇİN BASILI TUT",
+  "connecting": "BAĞLANILIYOR...",
+  "masking": "IP GİZLENİYOR",
+  "redirecting": "FONLAR AKTARILIYOR...",
+  "unlocking": "KİLİT AÇILIYOR...",
+  "dont_let_go": "SAKIN BIRAKMA!",
+  "access_ready": "ERİŞİM HAZIR",
+  "release_continue": "DEVAM İÇİN BIRAK",
+  "connection_lost": "BAĞLANTI KOPTU",
+  "try_again": "TEKRAR DENE",
+  "access_granted": "ERİŞİM VERİLDİ",
+  "win_title": "SOYGUN BAŞARILI!",
+  "funds_redirected": "Para şuraya gitti:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "ŞİMDİ ÇEK"
+}

@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELÉ: DETEKTERER...",
+  "target_jackpot": "Mål Jackpot",
+  "waiting_input": "VENTER PÅ INPUT...",
+  "hold_hint": "HOLD FOR Å HACKE",
+  "connecting": "KOBLER TIL...",
+  "masking": "MASKERER IP",
+  "redirecting": "OVERFØRER MIDLER...",
+  "unlocking": "LÅSER OPP...",
+  "dont_let_go": "IKKE SLIPP!",
+  "access_ready": "TILGANG KLAR",
+  "release_continue": "SLIPP FOR Å FORTSETTE",
+  "connection_lost": "MISTET KONTAKTEN",
+  "try_again": "PRØV IGJEN (HOLD)",
+  "access_granted": "TILGANG INNVILGET",
+  "win_title": "KUPE SUKSESS!",
+  "funds_redirected": "Midler sendt til:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "TA UT NÅ"
+}

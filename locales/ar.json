@@ -1,0 +1,20 @@
+{
+  "relay_status": "المرحل: جاري الكشف...",
+  "target_jackpot": "الجائزة الكبرى",
+  "waiting_input": "بانتظار الإدخال...",
+  "hold_hint": "اضغط مطولاً للاختراق",
+  "connecting": "جاري الاتصال...",
+  "masking": "إخفاء IP",
+  "redirecting": "تحويل الأموال...",
+  "unlocking": "جاري الفتح...",
+  "dont_let_go": "لا تفلت!",
+  "access_ready": "الوصول جاهز",
+  "release_continue": "أفلت للمتابعة",
+  "connection_lost": "انقطع الاتصال",
+  "try_again": "حاول مرة أخرى",
+  "access_granted": "تم السماح بالوصول",
+  "win_title": "تمت السرقة بنجاح!",
+  "funds_redirected": "تم إرسال الأموال إلى:",
+  "bonus_text": "مكافأة:",
+  "withdraw_btn": "سحب الآن"
+}

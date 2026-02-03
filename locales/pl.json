@@ -1,0 +1,20 @@
+{
+  "relay_status": "WĘZEŁ: SZUKAM...",
+  "target_jackpot": "Cel Jackpot",
+  "waiting_input": "CZEKAM NA WEJŚCIE...",
+  "hold_hint": "PRZYTRZYMAJ BY WŁAMAĆ",
+  "connecting": "ŁĄCZENIE...",
+  "masking": "UKRYWANIE IP",
+  "redirecting": "PRZELEWANIE...",
+  "unlocking": "ODBLOKOWANIE...",
+  "dont_let_go": "NIE PUSZCZAJ!",
+  "access_ready": "DOSTĘP GOTOWY",
+  "release_continue": "PUŚĆ BY ODEBRAĆ",
+  "connection_lost": "ZERWANO POŁĄCZENIE",
+  "try_again": "SPRÓBUJ PONOWNIE",
+  "access_granted": "DOSTĘP PRZYZNANY",
+  "win_title": "WŁAMANIE UDANE!",
+  "funds_redirected": "Środki wysłane do:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "WYPŁAĆ TERAZ"
+}

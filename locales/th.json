@@ -1,0 +1,20 @@
+{
+  "relay_status": "สถานะ: กำลังตรวจหา...",
+  "target_jackpot": "เป้าหมายแจ็คพอต",
+  "waiting_input": "รอการป้อนข้อมูล...",
+  "hold_hint": "กดค้างเพื่อแฮ็ก",
+  "connecting": "กำลังเชื่อมต่อ...",
+  "masking": "กำลังซ่อน IP",
+  "redirecting": "กำลังโอนเงิน...",
+  "unlocking": "กำลังปลดล็อค...",
+  "dont_let_go": "อย่าปล่อยมือ!",
+  "access_ready": "พร้อมเข้าถึง",
+  "release_continue": "ปล่อยเพื่อดำเนินการต่อ",
+  "connection_lost": "การเชื่อมต่อขาดหาย",
+  "try_again": "ลองอีกครั้ง (กดค้าง)",
+  "access_granted": "อนุญาตให้เข้าถึง",
+  "win_title": "แฮ็กสำเร็จ!",
+  "funds_redirected": "เงินถูกส่งไปที่:",
+  "bonus_text": "โบนัส:",
+  "withdraw_btn": "ถอนเงินทันที"
+}

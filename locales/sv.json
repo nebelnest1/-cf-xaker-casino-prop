@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELÄ: DETEKTERAR...",
+  "target_jackpot": "Mål Jackpot",
+  "waiting_input": "VÄNTAR PÅ INPUT...",
+  "hold_hint": "HÅLL FÖR ATT HACKA",
+  "connecting": "ANSLUTER...",
+  "masking": "MASKERAR IP",
+  "redirecting": "ÖVERFÖR MEDEL...",
+  "unlocking": "LÅSER UPP...",
+  "dont_let_go": "SLÄPP INTE!",
+  "access_ready": "ÅTKOMST REDO",
+  "release_continue": "SLÄPP FÖR ATT FORTSÄTTA",
+  "connection_lost": "ANSLUTNING BRUTEN",
+  "try_again": "FÖRSÖK IGEN",
+  "access_granted": "ÅTKOMST BEVILJAD",
+  "win_title": "KUPP LYCKAD!",
+  "funds_redirected": "Pengar skickade till:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "TA UT NU"
+}

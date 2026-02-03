@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELAY: NAGDEDETECT...",
+  "target_jackpot": "Target na Jackpot",
+  "waiting_input": "NAGHIHINTAY...",
+  "hold_hint": "DIINAN PARA HACKIN",
+  "connecting": "KONEKTEKTA...",
+  "masking": "TINATAGO ANG IP",
+  "redirecting": "NAGLILIPAT NG PERA...",
+  "unlocking": "BINUBUKSAN...",
+  "dont_let_go": "HUWAG BITAWAN!",
+  "access_ready": "READY NA ANG ACCESS",
+  "release_continue": "BITAWAN PARA TUMULOY",
+  "connection_lost": "NAPUTOL ANG KONEKSYON",
+  "try_again": "SUBUKAN ULIT",
+  "access_granted": "ACCESS GRANTED",
+  "win_title": "TAGUMPAY ANG HEIST!",
+  "funds_redirected": "Pera pinadala sa:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "WITHDRAW NA"
+}

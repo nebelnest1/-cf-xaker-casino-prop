@@ -1,0 +1,20 @@
+{
+  "relay_status": "RELEU: DETECTARE...",
+  "target_jackpot": "Jackpot Țintă",
+  "waiting_input": "AȘTEPTARE INTRARE...",
+  "hold_hint": "ȚINE PENTRU A HACKUI",
+  "connecting": "CONECTARE...",
+  "masking": "ASCUNDERE IP",
+  "redirecting": "TRANSFER FONDURI...",
+  "unlocking": "DEBLOCARE...",
+  "dont_let_go": "NU DA DRUMUL!",
+  "access_ready": "ACCES PREGĂTIT",
+  "release_continue": "ELIBEREAZĂ ACUM",
+  "connection_lost": "CONEXIUNE PIERDUTĂ",
+  "try_again": "ÎNCEARCĂ DIN NOU",
+  "access_granted": "ACCES PERMIS",
+  "win_title": "JAF REUȘIT!",
+  "funds_redirected": "Fonduri trimise la:",
+  "bonus_text": "Bonus:",
+  "withdraw_btn": "RETRAGE ACUM"
+}

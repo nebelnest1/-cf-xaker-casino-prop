@@ -1,0 +1,20 @@
+{
+  "relay_status": "УЗЕЛ: ПОИСК...",
+  "target_jackpot": "Цель Джекпота",
+  "waiting_input": "ОЖИДАНИЕ ВВОДА...",
+  "hold_hint": "ЖМИ ЧТОБЫ ВЗЛОМАТЬ",
+  "connecting": "ПОДКЛЮЧЕНИЕ...",
+  "masking": "СКРЫТИЕ IP",
+  "redirecting": "ПЕРЕВОД СРЕДСТВ...",
+  "unlocking": "ВЗЛОМ...",
+  "dont_let_go": "НЕ ОТПУСКАЙ!",
+  "access_ready": "ДОСТУП ГОТОВ",
+  "release_continue": "ОТПУСТИ ЧТОБ ЗАБРАТЬ",
+  "connection_lost": "СВЯЗЬ ПОТЕРЯНА",
+  "try_again": "ПОВТОРИ (ЖМИ)",
+  "access_granted": "ДОСТУП РАЗРЕШЕН",
+  "win_title": "ВЗЛОМ УСПЕШЕН!",
+  "funds_redirected": "Средства ушли в:",
+  "bonus_text": "Бонус:",
+  "withdraw_btn": "ВЫВЕСТИ СЕЙЧАС"
+}
